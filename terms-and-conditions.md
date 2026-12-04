@@ -30,4 +30,4 @@ We may update these terms; the effective date above shows the latest version.
 
 ## Contact
 
-[Open an issue](https://github.com/lvanyal/nova_policy/issues).
+[onpalm.app@gmail.com](mailto:onpalm.app@gmail.com)

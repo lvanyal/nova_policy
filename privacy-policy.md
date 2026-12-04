@@ -36,4 +36,4 @@ We may update this policy; the effective date above shows the latest version.
 
 ## Contact
 
-Questions about this policy: [open an issue](https://github.com/lvanyal/nova_policy/issues).
+Questions about this policy: [onpalm.app@gmail.com](mailto:onpalm.app@gmail.com).
