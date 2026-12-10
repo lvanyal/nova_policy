@@ -1,28 +1,30 @@
-# Terms and Conditions
+# Terms of Use
 
-**Ami: Seamless Carousel Maker** · Effective December 4, 2026
+Amika: Collage and Video Maker · Effective December 10, 2026
 
-By downloading or using Ami you agree to these terms. If you obtained Ami from the App Store, Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies.
+By downloading or using Amika (formerly Ami) you agree to these terms. If you obtained Amika from the App Store, Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies.
 
-## Ami Pro subscription
+## Free to use
 
-- Ami Pro is an auto-renewable subscription. Payment is charged to your Apple ID account at confirmation of purchase.
-- The subscription renews automatically unless it is cancelled at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the end of the current period.
-- You can manage or cancel the subscription in your App Store account settings (Settings → your name → Subscriptions).
-- Any unused portion of a free trial is forfeited when you purchase a subscription.
-- Prices are shown in the app before purchase and may vary by country.
+All features and templates are currently free. If a subscription (Amika Pro) is offered in the future:
+
+  - It will be an auto-renewable subscription charged to your Apple ID or Google Play account at confirmation of purchase.
+  - It will renew automatically unless cancelled at least 24 hours before the end of the current period; your account is charged for renewal within 24 hours before the end of the period.
+  - You can manage or cancel it in your App Store or Google Play account settings.
+  - Any unused portion of a free trial is forfeited when you purchase a subscription.
+  - Prices will be shown in the app before purchase and may vary by country.
 
 ## Your content
 
-You keep all rights to the photos, videos and text you use in Ami. You are responsible for having the rights to the content you edit and share. Templates, stickers and fonts included in Ami may be used in the content you create with the app.
+You keep all rights to the photos, videos and text you use in Amika. You are responsible for having the rights to the content you edit and share. Templates, stickers and fonts included in Amika may be used in the content you create with the app.
 
 ## Acceptable use
 
-Do not use Ami to create or share content that is unlawful, infringes others' rights, or harasses others.
+Do not use Amika — including the support chat — to create, send or share content that is unlawful, infringes others' rights, or harasses others.
 
 ## Disclaimer
 
-Ami is provided "as is" without warranties of any kind. To the extent permitted by law, we are not liable for indirect or consequential damages, or for loss of content; keep copies of important work.
+Amika is provided "as is" without warranties of any kind. To the extent permitted by law, we are not liable for indirect or consequential damages, or for loss of content; keep copies of important work.
 
 ## Changes
 
