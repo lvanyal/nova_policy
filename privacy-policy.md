@@ -14,7 +14,7 @@ When you allow access, Amika reads the photos and videos you choose from your de
 
 **Crash and error reports (Firebase Crashlytics).** If the app crashes or hits an error, it sends a technical report: what went wrong in the code, the app version, device model, operating system, free memory and storage, and the app's recent technical log lines (for example which step of an export was running; these can include the names of files inside the app). We use these reports only to find and fix bugs. Reports are kept for up to 90 days.
 
-**Support chat (Cloud Firestore).** If you write to us in Settings → Contact us, your messages and any picture you choose to attach are stored on Firebase servers so we can read and answer them. Each conversation is identified only by a random ID generated on your device; we also see the platform and operating-system version, the app language, a random technical ID generated on your device and whether Amika Pro is active. Please don't include personal information you don't want us to have. Conversations are kept until they are no longer needed to help you, or until you ask us to delete them.
+**Support chat (Cloud Firestore).** If you write to us in Settings → Contact us, your messages and any picture you choose to attach are stored on Firebase servers so we can read and answer them. Each conversation is identified only by a random ID generated on your device; we also see the platform and operating-system version, the app language and a random technical ID generated on your device. Please don't include personal information you don't want us to have. Conversations are kept until they are no longer needed to help you, or until you ask us to delete them.
 
 ## Service providers
 
