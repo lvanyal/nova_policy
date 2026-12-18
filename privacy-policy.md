@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Amika: Collage and Video Maker · Effective December 10, 2026
+Amika: Collage and Video Maker · Effective December 18, 2026
 
 Amika (formerly Ami) is a photo and video editor for creating Reels, collages, carousels and stories. Your photos, videos and projects stay on your device. There is no sign-up and no user account. To keep the app working well we use a few services from Google Firebase, described below. We do not sell data, show ads, or track you across other companies' apps and websites.
 
@@ -16,9 +16,23 @@ When you allow access, Amika reads the photos and videos you choose from your de
 
 **Support chat (Cloud Firestore).** If you write to us in Settings → Contact us, your messages and any picture you choose to attach are stored on Firebase servers so we can read and answer them. Each conversation is identified only by a random ID generated on your device; we also see the platform and operating-system version, the app language and a random technical ID generated on your device. Please don't include personal information you don't want us to have. Conversations are kept until they are no longer needed to help you, or until you ask us to delete them.
 
+## AI assistant (optional)
+
+Amika has an optional assistant that suggests templates and tools and can change your design when you ask (for example "make the text bigger"). It works only after you allow it on the screen shown before its first use, and you can withdraw that permission at any time with the ⓘ button in the assistant.
+
+**What is sent.** When you send a request, the text of your request and a short description of the slide you are editing — the texts on it, their fonts and colours, and the type of each layer (photo, video, text, sticker) — are sent to **Google Gemini**, a third-party artificial-intelligence service, through Firebase AI Logic. A list of Amika's own template names may be sent with it. **Your photos and videos are never sent.** Requests are not linked to your identity and are not used for advertising.
+
+**Voice.** If you tap the microphone, your phone's built-in speech recognition (Apple on iPhone, Google on Android) turns your words into text; Amika receives only that text, never the recording. Speech recognition may be processed on the device or by Apple or Google under their own privacy policies.
+
+**How Google handles it.** Google processes these requests to provide the answer and, as its terms describe, keeps them for a limited time to detect abuse and meet legal obligations; see the [Gemini API Additional Terms](https://ai.google.dev/gemini-api/terms) and [Google's Privacy Policy](https://policies.google.com/privacy). Please don't put personal information in your requests.
+
+**Device check.** To stop abuse of the assistant, requests carry a Firebase App Check token that confirms they come from a genuine copy of Amika (App Attest on iPhone, Play Integrity on Android); it contains no personal information.
+
+**Reporting.** If the assistant writes something inappropriate, tap the flag next to its message to report it to us through the support chat.
+
 ## Service providers
 
-Firebase is provided by Google LLC, which processes the data above on our behalf; see [Privacy and Security in Firebase](https://firebase.google.com/support/privacy) and [Google's Privacy Policy](https://policies.google.com/privacy). Support chat data is stored in Google Cloud's European region. Some optional fonts are downloaded from Google Fonts when you select them; such a request reveals your IP address to Google. Links you open (for example to Instagram) are handled by those services under their own policies.
+Firebase (including Firebase AI Logic and Gemini) is provided by Google LLC, which processes the data above on our behalf; see [Privacy and Security in Firebase](https://firebase.google.com/support/privacy) and [Google's Privacy Policy](https://policies.google.com/privacy). Support chat data is stored in Google Cloud's European region. Some optional fonts are downloaded from Google Fonts when you select them; such a request reveals your IP address to Google. Links you open (for example to Instagram) are handled by those services under their own policies.
 
 ## Purchases
 
