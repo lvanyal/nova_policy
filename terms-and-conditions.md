@@ -1,18 +1,12 @@
 # Terms of Use
 
-Amika: Collage and Video Maker · Effective December 10, 2026
+Amika: Collage and Video Maker · Effective December 22, 2026
 
 By downloading or using Amika (formerly Ami) you agree to these terms. If you obtained Amika from the App Store, Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies.
 
 ## Free to use
 
-All features and templates are currently free. If a subscription (Amika Pro) is offered in the future:
-
-  - It will be an auto-renewable subscription charged to your Apple ID or Google Play account at confirmation of purchase.
-  - It will renew automatically unless cancelled at least 24 hours before the end of the current period; your account is charged for renewal within 24 hours before the end of the period.
-  - You can manage or cancel it in your App Store or Google Play account settings.
-  - Any unused portion of a free trial is forfeited when you purchase a subscription.
-  - Prices will be shown in the app before purchase and may vary by country.
+Amika is free: all features and templates are available to everyone, and the app has no in-app purchases or subscriptions.
 
 ## Your content
 

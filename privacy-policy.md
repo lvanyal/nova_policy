@@ -1,12 +1,12 @@
 # Privacy Policy
 
-Amika: Collage and Video Maker · Effective December 19, 2026
+Amika: Collage and Video Maker · Effective December 22, 2026
 
-Amika (formerly Ami) is a photo and video editor for creating Reels, collages, carousels and stories. Your photos, videos and projects stay on your device. There is no sign-up and no user account. To keep the app working well we use a few services from Google Firebase, described below. We do not sell data, show ads, or track you across other companies' apps and websites.
+Amika (formerly Ami) is a photo and video editor for creating Reels, collages, carousels and stories. Your photos, videos and projects stay on your device, unless you send something yourself: share your work, or attach a picture in the support chat. There is no sign-up and no user account. To keep the app working well we use a few services from Google Firebase, described below. We do not sell data, show ads, or track you across other companies' apps and websites.
 
 ## Your photos, videos and projects
 
-When you allow access, Amika reads the photos and videos you choose from your device's library. Media you add to a project is copied into the app's private storage on your device. Projects, drafts and settings are stored only on your device and are never uploaded by Amika. Effects such as background removal run on your device. When you export, the result is saved to your Photos library or handed to the app you choose in the share sheet; when you copy a sticker, it is placed on your device's clipboard. Deleting the app deletes its private storage.
+When you allow access, Amika reads the photos and videos you choose from your device's library. Media you add to a project is copied into the app's private storage on your device. Projects, drafts and settings are stored only on your device; Amika does not upload them. Effects such as background removal run on your device. When you export, the result is saved to your Photos library or handed to the app you choose in the share sheet; when you copy a sticker, it is placed on your device's clipboard. Deleting the app deletes its private storage.
 
 ## Information we collect
 
@@ -38,7 +38,7 @@ Firebase (including Firebase AI Logic and Gemini) is provided by Google LLC, whi
 
 ## Purchases
 
-All features are currently free. If subscriptions (Amika Pro) are offered in the future, they will be processed by Apple through the App Store or by Google Play; we never receive your payment details — the store tells the app only whether a subscription is active.
+Amika is free and has no in-app purchases or subscriptions. We never ask for or receive payment details.
 
 ## Your choices and rights
 
