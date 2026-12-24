@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Amika: Collage and Video Maker · Effective December 22, 2026
+Amika: Collage and Video Maker · Effective December 24, 2026
 
 Amika (formerly Ami) is a photo and video editor for creating Reels, collages, carousels and stories. Your photos, videos and projects stay on your device, unless you send something yourself: share your work, or attach a picture in the support chat. There is no sign-up and no user account. To keep the app working well we use a few services from Google Firebase, described below. We do not sell data, show ads, or track you across other companies' apps and websites.
 
@@ -20,13 +20,13 @@ When you allow access, Amika reads the photos and videos you choose from your de
 
 Amika has an optional assistant that suggests templates and tools and can change your design when you ask (for example "make the text bigger"). It works only after you allow it on the screen shown before its first use, and you can withdraw that permission at any time with the ⓘ button in the assistant.
 
-**What is sent.** When you send a request, the text of your request and a short description of the slide you are editing — the texts on it, their fonts and colours, and the type of each layer (photo, video, text, sticker) — are sent to **Google Gemini**, a third-party artificial-intelligence service, through Firebase AI Logic. A list of Amika's own template names may be sent with it. If you add photos or videos to the assistant, it also sends how many there are, their orientation, clip lengths and a few words describing what's in them (for example "cake, candles") — words worked out on your phone by its built-in image recognition (Apple Vision on iPhone, Google ML Kit on Android). **The photos and videos themselves are never sent.** Requests are not linked to your identity and are not used for advertising.
+**What is sent.** When you send a request, the text of your request and a short description of the slide you are editing — the texts on it, their fonts and colours, and the type of each layer (photo, video, text, sticker) — are sent to **Google Gemini**, a third-party artificial-intelligence service, through Firebase AI Logic. Up to three of your previous requests, so the assistant can follow the conversation, and a list of Amika's own template names may be sent with it. If you add photos or videos to the assistant, it also sends how many there are, their orientation, clip lengths and a few words describing what's in them (for example "cake, candles") — words worked out on your phone by its built-in image recognition (Apple Vision on iPhone, Google ML Kit on Android). **The photos and videos themselves are never sent.** Requests are not linked to your identity and are not used for advertising.
 
 **In the support chat.** When the assistant is on in the support chat (the ✦ button there, after the same permission), the text of each message you send there is also sent to Google Gemini so the assistant can answer at once; its answer is saved in the same conversation so we can see it and reply ourselves. Pictures you attach are never sent to Gemini. You can turn it off with the same ✦ button.
 
 **Voice.** If you tap the microphone, your phone's built-in speech recognition (Apple on iPhone, Google on Android) turns your words into text; Amika receives only that text, never the recording. Speech recognition may be processed on the device or by Apple or Google under their own privacy policies.
 
-**How Google handles it.** Google processes these requests to provide the answer and, as its terms describe, keeps them for a limited time to detect abuse and meet legal obligations; see the [Gemini API Additional Terms](https://ai.google.dev/gemini-api/terms) and [Google's Privacy Policy](https://policies.google.com/privacy). Please don't put personal information in your requests.
+**How Google handles it.** The assistant uses Gemini through Google Cloud. Google processes these requests to provide the answer and does not use them to train its models. It may cache them for up to 24 hours and may log them to detect abuse; see [how Google Cloud handles Gemini data](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/data-governance) and [Google's Privacy Policy](https://policies.google.com/privacy). Please don't put personal information in your requests.
 
 **Device check.** To stop abuse of the assistant, requests carry a Firebase App Check token that confirms they come from a genuine copy of Amika (App Attest on iPhone, Play Integrity on Android); it contains no personal information.
 
