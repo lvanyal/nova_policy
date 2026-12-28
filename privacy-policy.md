@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Amika: Collage and Video Maker · Effective December 24, 2026
+Amika: Collage and Video Maker · Effective December 28, 2026
 
 Amika (formerly Ami) is a photo and video editor for creating Reels, collages, carousels and stories. Your photos, videos and projects stay on your device, unless you send something yourself: share your work, or attach a picture in the support chat. There is no sign-up and no user account. To keep the app working well we use a few services from Google Firebase, described below. We do not sell data, show ads, or track you across other companies' apps and websites.
 

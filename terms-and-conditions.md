@@ -1,6 +1,6 @@
 # Terms of Use
 
-Amika: Collage and Video Maker · Effective December 24, 2026
+Amika: Collage and Video Maker · Effective December 28, 2026
 
 By downloading or using Amika (formerly Ami) you agree to these terms. If you obtained Amika from the App Store, Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies.
 
