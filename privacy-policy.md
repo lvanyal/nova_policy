@@ -10,7 +10,7 @@ When you allow access, Amika reads the photos and videos you choose from your de
 
 ## Information we collect
 
-**App usage (Firebase Analytics).** The app sends anonymous usage events — for example that a template was opened, a project was exported or a screen was viewed — together with the app version, device model, operating system, language and a random app-instance identifier. We use this only to understand which features people use and to improve the app. It is not used for advertising and is not linked to your identity.
+**App usage (Firebase Analytics).** The app sends anonymous usage events — for example that a template was opened, a project was exported or a screen was viewed — together with the app version, device model, operating system, language and a random app-instance identifier. We use this only to understand which features people use and to improve the app. It is not used to show you ads and is not linked to your identity. If you came to Amika from an Apple Ads advertisement, Apple tells the app which campaign, ad group and keyword it was; we keep this with the anonymous usage statistics to learn which ads work. It contains no advertising identifier and does not follow you in other apps or websites.
 
 **Crash and error reports (Firebase Crashlytics).** If the app crashes or hits an error, it sends a technical report: what went wrong in the code, the app version, device model, operating system, free memory and storage, and the app's recent technical log lines (for example which step of an export was running; these can include the names of files inside the app). We use these reports only to find and fix bugs. Reports are kept for up to 90 days.
 
@@ -38,7 +38,9 @@ Firebase (including Firebase AI Logic and Gemini) is provided by Google LLC, whi
 
 ## Purchases
 
-Amika is free and has no in-app purchases or subscriptions. We never ask for or receive payment details.
+Amika Plus is an optional subscription on iPhone, available from version 1.0.3. Apple handles the payment: we never ask for or receive your card or billing details. The app asks Apple whether a subscription is active and, for people who used Amika before the subscription, which version they started with.
+
+With a purchase the app creates a random token that says nothing about you. It lets us match Apple's notices about that subscription (started, renewed, cancelled, refunded) with the random app-instance identifier of Firebase Analytics, so we can see how the subscription is doing. Next to it we keep which screen of the app the purchase was made from and, if you came from an Apple Ads advertisement, which one. All of this is stored on Firebase servers and is not linked to your name, email or Apple account.
 
 ## Your choices and rights
 
