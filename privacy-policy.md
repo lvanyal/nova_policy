@@ -1,12 +1,14 @@
 # Privacy Policy
 
-Amika: Collage and Video Maker · Effective December 28, 2026
+Amika: Collage and Video Maker · Effective December 30, 2026
 
 Amika (formerly Ami) is a photo and video editor for creating Reels, collages, carousels and stories. Your photos, videos and projects stay on your device, unless you send something yourself: share your work, or attach a picture in the support chat. There is no sign-up and no user account. To keep the app working well we use a few services from Google Firebase, described below. We do not sell data, show ads, or track you across other companies' apps and websites.
 
 ## Your photos, videos and projects
 
 When you allow access, Amika reads the photos and videos you choose from your device's library. Media you add to a project is copied into the app's private storage on your device. Projects, drafts and settings are stored only on your device; Amika does not upload them. Effects such as background removal run on your device. When you export, the result is saved to your Photos library or handed to the app you choose in the share sheet; when you copy a sticker, it is placed on your device's clipboard. Deleting the app deletes its private storage.
+
+**Subtitles (optional).** On Android, Amika can write subtitles for the speech in your video. The speech is recognised on your phone: the video, its sound and the text are not sent to us or anyone else. The first time you create subtitles, the app downloads a speech-recognition file (about 35 MB) that we host with Cloudflare. Like any download, this request reveals your IP address to Cloudflare; it contains nothing about you or your video. Everything after that works offline.
 
 ## Information we collect
 
