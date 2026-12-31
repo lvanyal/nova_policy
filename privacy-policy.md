@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Amika: Collage and Video Maker · Effective December 30, 2026
+Amika: Collage and Video Maker · Effective December 31, 2026
 
 Amika (formerly Ami) is a photo and video editor for creating Reels, collages, carousels and stories. Your photos, videos and projects stay on your device, unless you send something yourself: share your work, or attach a picture in the support chat. There is no sign-up and no user account. To keep the app working well we use a few services from Google Firebase, described below. We do not sell data, show ads, or track you across other companies' apps and websites.
 
@@ -40,9 +40,9 @@ Firebase (including Firebase AI Logic and Gemini) is provided by Google LLC, whi
 
 ## Purchases
 
-Amika Plus is an optional subscription on iPhone, available from version 1.0.3. Apple handles the payment: we never ask for or receive your card or billing details. The app asks Apple whether a subscription is active and, for people who used Amika before the subscription, which version they started with.
+Amika Plus is an optional subscription: on iPhone from version 1.0.3, on Android from version 1.0.4. Apple or Google handles the payment: we never ask for or receive your card or billing details. The app asks Apple or Google whether a subscription is active. For people who used Amika before the subscription, the app on iPhone asks Apple which version they started with; on Android it keeps a note about it on the phone, and Google's backup of your phone may include that note.
 
-With a purchase the app creates a random token that says nothing about you. It lets us match Apple's notices about that subscription (started, renewed, cancelled, refunded) with the random app-instance identifier of Firebase Analytics, so we can see how the subscription is doing. Next to it we keep which screen of the app the purchase was made from and, if you came from an Apple Ads advertisement, which one. All of this is stored on Firebase servers and is not linked to your name, email or Apple account.
+With a purchase the app creates a random token that says nothing about you. It lets us match Apple's or Google's notices about that subscription (started, renewed, cancelled, refunded) with the random app-instance identifier of Firebase Analytics, so we can see how the subscription is doing. For each notice we keep the order number, the plan, the price, the currency and the country of the store. Next to it we keep which screen of the app the purchase was made from and, if you came from an Apple Ads advertisement, which one. All of this is stored on Firebase servers and is not linked to your name, email, Apple account or Google account.
 
 ## Your choices and rights
 
